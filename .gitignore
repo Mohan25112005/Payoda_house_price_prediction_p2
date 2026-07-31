@@ -1,0 +1,39 @@
+# Python Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Node/React Dependencies & Bundles
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.eslintcache
+
+# CatBoost & Machine Learning Cache
+catboost_info/
+model/*.joblib
+
+# Local Database & Settings
+*.db
+*.sqlite
+backend/app/db/*.db
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs and Reports
+*.log
+backend/logs/
+reports/*.pdf
+
+# OS Specific
+.DS_Store
+Thumbs.db
